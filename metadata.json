@@ -1,0 +1,6 @@
+{
+  "name": "TRX ANALYTICS",
+  "description": "Live TRX WinGo 1-Minute analytics dashboard with authoritative period synchronization, official history tracking, persistent storage, and live verified charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
